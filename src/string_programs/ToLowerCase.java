@@ -27,14 +27,13 @@ public class ToLowerCase {
 		System.out.println(str3);
 
 		// Reverse the string using StringBuffer
-		StringBuffer sb = new StringBuffer("Sultane");
-		sb.append(str3);
-		System.out.println(sb);
-		System.out.println(sb.reverse());
-
-		// Reverse using StringBuilder
-		StringBuilder sb1 = new StringBuilder(str2);
-		System.out.println(sb1.reverse());
+		/*
+		 * StringBuffer sb = new StringBuffer("Sultane"); sb.append(str3);
+		 * System.out.println(sb); System.out.println(sb.reverse());
+		 * 
+		 * // Reverse using StringBuilder StringBuilder sb1 = new StringBuilder(str2);
+		 * System.out.println(sb1.reverse());
+		 */
 
 	}
 
